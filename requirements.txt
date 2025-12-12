@@ -1,6 +1,7 @@
 Flask==2.2.2
 Werkzeug==2.2.3
-rembg>=2.0.62
+rembg[cpu]  # if you want use CPU
+#rembg[gpu] # if you want use GPU
 Pillow>=9.2.0
 python-telegram-bot>=20.0
 python-dotenv>=1.0.0
